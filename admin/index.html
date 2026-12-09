@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Bimslee Admin — Store Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <!-- ============ LOGIN ============ -->
+  <section class="login-view" id="loginView">
+    <form class="login-card" id="loginForm">
+      <span class="login-card__mark">B</span>
+      <p class="eyebrow">Bimslee Essentials Hub</p>
+      <h1>Store admin</h1>
+      <p class="login-card__sub">Sign in to manage products, sign-ups and store settings.</p>
+      <label for="adminPassword">Admin password</label>
+      <input type="password" id="adminPassword" name="password" placeholder="Enter password" autocomplete="current-password" required />
+      <p class="form-msg" id="loginMsg" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn btn-dark btn--block">Sign in</button>
+      <a class="login-card__back" href="/">← Back to store</a>
+    </form>
+  </section>
+
+  <!-- ============ DASHBOARD ============ -->
+  <div class="app-view" id="appView" hidden>
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="sidebar__mark">B</span>
+        <div><strong>BIMSLEE</strong><small>ESSENTIALS HUB</small></div>
+      </div>
+      <nav class="sidebar__nav" aria-label="Admin sections">
+        <button class="nav-item is-active" data-tab="products"><span>◧</span> Products <em id="navProductCount">0</em></button>
+        <button class="nav-item" data-tab="signups"><span>✉</span> Sign-ups <em id="navSignupCount">0</em></button>
+        <button class="nav-item" data-tab="orders"><span>▤</span> Orders <em id="navOrderCount">0</em></button>
+        <button class="nav-item" data-tab="settings"><span>⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="/" target="_blank" rel="noopener">View store ↗</a>
+        <button id="logoutBtn" class="text-btn">Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="main__head">
+        <div><p class="eyebrow">Store management</p><h1 id="pageTitle">Products</h1><span class="live-status" id="liveStatus">● Connecting…</span></div>
+        <button class="btn btn-dark" id="addProductBtn">+ Add product</button>
+      </header>
+
+      <p class="global-msg" id="globalMsg" role="status" aria-live="polite" hidden></p>
+
+      <!-- Products -->
+      <section class="panel is-active" id="panel-products">
+        <div class="card table-card">
+          <div class="card__head"><h2>Catalogue</h2><span>Changes appear on the storefront instantly.</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Status</th><th class="right">Actions</th></tr></thead>
+              <tbody id="productRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sign-ups -->
+      <section class="panel" id="panel-signups" hidden>
+        <div class="card table-card">
+          <div class="card__head"><h2>Newsletter sign-ups</h2><button class="text-btn" id="refreshSignups">Refresh ↻</button></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Email</th><th>Source</th><th>Date</th><th class="right">Actions</th></tr></thead>
+              <tbody id="signupRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Orders -->
+      <section class="panel" id="panel-orders" hidden>
+        <div class="card table-card">
+          <div class="card__head"><h2>Orders</h2><span>New orders appear here instantly after payment.</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th><th class="right">Actions</th></tr></thead>
+              <tbody id="orderRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Settings -->
+      <section class="panel" id="panel-settings" hidden>
+        <form class="card settings-card" id="settingsForm">
+          <div class="card__head"><h2>Store settings</h2><span>These details update the storefront everywhere.</span></div>
+          <div class="field-grid">
+            <label>Shop name<input name="storeName" id="setStoreName" maxlength="120" /></label>
+            <label>Tagline<input name="tagline" id="setTagline" maxlength="120" /></label>
+            <label class="full">Announcement strip<input name="announcement" id="setAnnouncement" maxlength="300" /></label>
+            <label>Contact email<input name="email" id="setEmail" type="email" maxlength="120" /></label>
+            <label>WhatsApp number<input name="whatsapp" id="setWhatsapp" maxlength="120" /></label>
+          </div>
+          <div class="form-actions"><button type="submit" class="btn btn-dark">Save settings</button></div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <!-- ============ PRODUCT EDITOR ============ -->
+  <div class="modal-backdrop" id="editorBackdrop" hidden></div>
+  <section class="editor" id="editor" role="dialog" aria-modal="true" aria-labelledby="editorTitle" hidden>
+    <div class="editor__head">
+      <h2 id="editorTitle">Add product</h2>
+      <button class="close-btn" id="editorClose" aria-label="Close editor">×</button>
+    </div>
+    <form id="productForm" class="editor__body">
+      <input type="hidden" id="pId" name="id" />
+      <div class="field-grid">
+        <label class="full">Product name<input name="name" id="pName" maxlength="160" required /></label>
+        <label>Category
+          <select name="category" id="pCategory" required>
+            <option value="riggs">Riggs London</option>
+            <option value="designer">Designer</option>
+            <option value="sprays">Body Sprays</option>
+            <option value="oils">Perfume Oils</option>
+          </select>
+        </label>
+        <label>Scent family
+          <select name="family" id="pFamily">
+            <option value="fresh">Fresh</option>
+            <option value="floral">Floral</option>
+            <option value="woody">Woody</option>
+            <option value="warm">Warm</option>
+          </select>
+        </label>
+        <label>Price (₦)<input name="price" id="pPrice" type="number" min="0" step="1" required /></label>
+        <label>Size / volume<input name="size" id="pSize" maxlength="80" placeholder="100 ML · EAU DE PARFUM" /></label>
+        <label class="full">Notes<input name="notes" id="pNotes" maxlength="200" placeholder="Bergamot · Amber · Musk" /></label>
+        <label>Badge (optional)<input name="tag" id="pTag" maxlength="60" placeholder="Bestseller" /></label>
+        <label>Image path<input name="image" id="pImage" maxlength="300" placeholder="assets/products/photo.jpg" /></label>
+        <label class="full">Upload a photo
+          <input type="file" id="pUpload" accept="image/jpeg,image/png,image/webp,image/gif" />
+          <small>JPG, PNG, WebP or GIF · up to 3 MB. Uploaded images are saved to assets/products/.</small>
+        </label>
+        <label class="full checkbox-row"><input type="checkbox" name="featured" id="pFeatured" /> Mark as featured</label>
+        <label class="full checkbox-row"><input type="checkbox" name="active" id="pActive" checked /> Show on storefront</label>
+        <label class="full">Description<textarea name="description" id="pDescription" maxlength="800" rows="4"></textarea></label>
+      </div>
+      <div class="editor__preview"><img id="pPreview" src="" alt="Product preview" hidden /></div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-ghost" id="editorCancel">Cancel</button>
+        <button type="submit" class="btn btn-dark" id="editorSave">Save product</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ============ ORDER DETAIL ============ -->
+  <div class="modal-backdrop" id="orderBackdrop" hidden></div>
+  <section class="editor" id="orderDetail" role="dialog" aria-modal="true" aria-labelledby="orderDetailTitle" hidden>
+    <div class="editor__head">
+      <h2 id="orderDetailTitle">Order</h2>
+      <button class="close-btn" id="orderClose" aria-label="Close order detail">×</button>
+    </div>
+    <div class="editor__body" id="orderDetailBody"></div>
+  </section>
+
+  <script src="/admin/admin.js" defer></script>
+</body>
+</html>
