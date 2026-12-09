@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bimslee Essentials Hub — Authentic Perfumes &amp; Perfume Oils in Nigeria</title>
+  <meta name="description" content="Shop authentic fragrances in Nigeria — Riggs London sprays, designer favourites and concentrated perfume oils. Curated, verified and delivered nationwide." />
+  <meta name="theme-color" content="#faf8f5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Bimslee Essentials Hub, home">
+        <span class="brand__name">BIMSLEE</span>
+        <span class="brand__sub">ESSENTIALS HUB</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#collection">Shop</a>
+        <a href="#featured">Brands</a>
+        <a href="#story">Our Story</a>
+        <a href="#journal">Scent Guide</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search fragrances" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Open shopping bag" title="Shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#collection" class="btn btn-dark btn--sm nav-shop">Shop now</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#collection">Shop all</a>
+      <a href="#featured">Brands</a>
+      <a href="#story">Our Story</a>
+      <a href="#ritual">Wear it your way</a>
+      <a href="#journal">Scent Guide</a>
+      <a href="#newsletter">Scent List</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span> Authentic Fragrances · Curated in Nigeria</p>
+          <h1 class="hero__title">Authentic scents. <em>Honest</em> prices.</h1>
+          <p class="hero__text">From everyday Riggs London sprays to designer favourites and concentrated perfume oils — sourced, verified and delivered anywhere in Nigeria.</p>
+          <div class="hero__actions">
+            <a href="#collection" class="btn btn-dark">Shop the collection
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+            </a>
+            <button class="btn btn-ghost" id="finderBtn">Find your scent</button>
+          </div>
+          <div class="hero__proof">
+            <div class="stars" aria-label="Rated 4.9 out of 5">★★★★★</div>
+            <span><strong>4.9/5</strong> from 2,400+ happy customers</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal style="--delay: 120ms">
+          <div class="hero__arch"></div>
+          <div class="hero__glow"></div>
+          <span class="petal petal--1"></span>
+          <span class="petal petal--2"></span>
+          <span class="petal petal--3"></span>
+
+          <img class="hero__product-image" id="heroProductImage" src="assets/products/riggs-sceptre.jpg" alt="Riggs Of London Sceptre Eau de Parfum 100ml" />
+
+          <div class="hero-badge"><strong>01</strong><span>FEATURED BRAND</span></div>
+          <div class="hero-note-card">
+            <span class="hero-note-card__label" id="heroNoteLabel">Riggs Of London · EDP</span>
+            <span id="heroNotes">Bergamot · Amber · Musk</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#collection" aria-label="Scroll to collection">
+        <span>Scroll to shop</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>100% authentic bottles</span><b>✦</b><span>Nationwide delivery</span><b>✦</b><span>Sprays &amp; perfume oils</span><b>✦</b><span>Fair, honest prices</span><b>✦</b><span>Curated, never made in-house</span><b>✦</b>
+        <span>100% authentic bottles</span><b>✦</b><span>Nationwide delivery</span><b>✦</b><span>Sprays &amp; perfume oils</span><b>✦</b><span>Fair, honest prices</span><b>✦</b><span>Curated, never made in-house</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="section collection" id="collection">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> The Collection</p>
+            <h2 class="section-title">Real brands. <em>Real</em> scents.</h2>
+          </div>
+          <p class="section-desc">Hand-picked fragrances our customers keep coming back for — from ₦5,500 perfume oils to designer favourites.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter fragrances" data-reveal>
+          <button class="filter is-active" role="tab" aria-selected="true" data-filter="all">All scents</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="riggs">Riggs London</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="designer">Designer</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="sprays">Body Sprays</button>
+          <button class="filter" role="tab" aria-selected="false" data-filter="oils">Perfume Oils</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- 1 -->
+          <article class="product-card" data-category="riggs" data-name="Riggs Of London Sceptre EDP 100ml" data-notes="Bergamot Amber Musk Woody" data-reveal>
+            <div class="product-card__media">
+              <span class="product-card__tag">Featured</span>
+              <button class="quick-view" data-quickview="0" aria-label="Quick view Riggs Of London Sceptre EDP">Quick view</button>
+              <img src="assets/products/riggs-sceptre.jpg" alt="Riggs Of London Sceptre Eau de Parfum 100ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Riggs Of London Sceptre</h3><span class="price">₦54,999</span></div>
+              <p class="product-card__notes">100ml · Bergamot · Amber · Musk</p>
+              <button class="add-btn" data-add="0">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="product-card" data-category="riggs" data-name="Riggs Of London Ethos EDP 100ml" data-notes="Woody Aromatic Amber Spices" data-reveal style="--delay:60ms">
+            <div class="product-card__media">
+              <span class="product-card__tag">Riggs London</span>
+              <button class="quick-view" data-quickview="1" aria-label="Quick view Riggs Of London Ethos EDP">Quick view</button>
+              <img src="assets/products/riggs-ethos.jpg" alt="Riggs Of London Ethos Eau de Parfum 100ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Riggs Of London Ethos</h3><span class="price">₦64,999</span></div>
+              <p class="product-card__notes">100ml · Woody · Aromatic · Amber</p>
+              <button class="add-btn" data-add="1">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="product-card" data-category="riggs" data-name="Riggs Hero EDP 30ml" data-notes="Bergamot Apple Lavender Patchouli" data-reveal style="--delay:120ms">
+            <div class="product-card__media">
+              <button class="quick-view" data-quickview="2" aria-label="Quick view Riggs Hero EDP">Quick view</button>
+              <img src="assets/products/riggs-chief-30ml.jpg" alt="Riggs Hero Eau de Parfum 30ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Riggs Hero EDP</h3><span class="price">₦7,999</span></div>
+              <p class="product-card__notes">30ml · Bergamot · Apple · Patchouli</p>
+              <button class="add-btn" data-add="2">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="product-card" data-category="sprays" data-name="Riggs Ace Body Spray 250ml" data-notes="Fresh Musky Clean" data-reveal style="--delay:180ms">
+            <div class="product-card__media">
+              <button class="quick-view" data-quickview="3" aria-label="Quick view Riggs Ace Body Spray">Quick view</button>
+              <img src="assets/products/riggs-ace.jpg" alt="Riggs London Ace Deodorant Body Spray 250ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Riggs Ace Body Spray</h3><span class="price">₦7,999</span></div>
+              <p class="product-card__notes">250ml · Fresh · Musky · Everyday</p>
+              <button class="add-btn" data-add="3">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="product-card" data-category="designer" data-name="Lattafa Yara Moi EDP 100ml" data-notes="Vanilla Jasmine Amber Caramel" data-reveal>
+            <div class="product-card__media">
+              <span class="product-card__tag">Designer favourite</span>
+              <button class="quick-view" data-quickview="4" aria-label="Quick view Lattafa Yara Moi EDP">Quick view</button>
+              <img src="assets/products/yara-moi.webp" alt="Lattafa Yara Moi Eau de Parfum 100ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Lattafa Yara Moi EDP</h3><span class="price">₦29,000</span></div>
+              <p class="product-card__notes">100ml · Vanilla · Jasmine · Amber</p>
+              <button class="add-btn" data-add="4">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="product-card" data-category="designer" data-name="Armaf Club de Nuit Untold 105ml" data-notes="Saffron Ambergris Amberwood Cedar" data-reveal style="--delay:60ms">
+            <div class="product-card__media">
+              <button class="quick-view" data-quickview="5" aria-label="Quick view Armaf Club de Nuit Untold">Quick view</button>
+              <img src="assets/products/club-de-nuit-untold.jpg" alt="Armaf Club de Nuit Untold Eau de Parfum 105ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Club de Nuit Untold</h3><span class="price">₦62,500</span></div>
+              <p class="product-card__notes">105ml · Saffron · Ambergris · Cedar</p>
+              <button class="add-btn" data-add="5">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="product-card" data-category="oils" data-name="Naseem Burhan Perfume Oil 24ml" data-notes="Oud Amber Musk Woody" data-reveal>
+            <div class="product-card__media">
+              <span class="product-card__tag">Perfume oil</span>
+              <button class="quick-view" data-quickview="6" aria-label="Quick view Naseem Burhan Perfume Oil">Quick view</button>
+              <img src="assets/products/naseem-burhan.jpg" alt="Naseem Burhan Concentrated Perfume Oil 24ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Naseem Burhan Oil</h3><span class="price">₦5,500</span></div>
+              <p class="product-card__notes">24ml roll-on · Oud · Amber · Musk</p>
+              <button class="add-btn" data-add="6">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="product-card" data-category="oils" data-name="Naseem Tayiba Roll-On Oil 24ml" data-notes="Floral Musk Soft Sweet" data-reveal style="--delay:60ms">
+            <div class="product-card__media">
+              <button class="quick-view" data-quickview="7" aria-label="Quick view Naseem Tayiba Roll-On Oil">Quick view</button>
+              <img src="assets/products/naseem-tayiba.jpg" alt="Naseem Tayiba Roll On Perfume Oil 24ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Naseem Tayiba Oil</h3><span class="price">₦5,500</span></div>
+              <p class="product-card__notes">24ml roll-on · Floral · Musk · Soft</p>
+              <button class="add-btn" data-add="7">Add to bag <span>+</span></button>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="product-card" data-category="oils" data-name="Munjul Ispahan Perfume Oil 30ml" data-notes="Rose Raspberry Lychee" data-reveal style="--delay:120ms">
+            <div class="product-card__media">
+              <button class="quick-view" data-quickview="8" aria-label="Quick view Munjul Ispahan Perfume Oil">Quick view</button>
+              <img src="assets/products/munjul-ispahan.png" alt="Munjul Ispahan Perfume Oil 30ml" loading="lazy" />
+            </div>
+            <div class="product-card__info">
+              <div class="product-card__head"><h3>Munjul Ispahan Oil</h3><span class="price">₦49,000</span></div>
+              <p class="product-card__notes">30ml · Rose · Raspberry · Lychee</p>
+              <button class="add-btn" data-add="8">Add to bag <span>+</span></button>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="noResults" hidden>No fragrances match that search. Try a brand or note like “Riggs”, “oud” or “oil”.</p>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED BRAND ============ -->
+    <section class="section signature" id="featured">
+      <div class="container signature__inner">
+        <div class="signature__visual" data-reveal>
+          <div class="signature__circle"></div>
+          <div class="signature__halo"></div>
+          <img class="signature__product-image" id="signatureProductImage" src="assets/products/riggs-sceptre.jpg" alt="Riggs Of London Sceptre Eau de Parfum 100ml" loading="lazy" />
+          <span class="signature__stamp">RIGGS</span>
+        </div>
+
+        <div class="signature__copy" data-reveal style="--delay:120ms">
+          <p class="eyebrow"><span class="eyebrow__line"></span> Featured Brand</p>
+          <h2 class="section-title" id="signatureTitle">Riggs <em>Of London</em></h2>
+          <p class="signature__text" id="signatureText">A name Nigeria knows and trusts. Riggs London covers every budget — from pocket-friendly 30ml sprays to the polished Of London line. Sceptre is our pick from the premium range: confident, warm and beautifully presented.</p>
+
+          <div class="note-list">
+            <div class="note-list__row"><span>Top notes</span><p id="noteTop">Bergamot · Pink Pepper</p></div>
+            <div class="note-list__row"><span>Heart notes</span><p id="noteHeart">Amber · Jasmine</p></div>
+            <div class="note-list__row"><span>Base notes</span><p id="noteBase">Sandalwood · Musk</p></div>
+          </div>
+
+          <div class="signature__buy">
+            <div><span class="signature__size" id="signatureSize">100 ML · EAU DE PARFUM</span><span class="signature__price" id="signaturePrice">₦54,999</span></div>
+            <button class="btn btn-dark" id="signatureAdd" data-add="0">Add to bag
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="section story" id="story">
+      <div class="container story__inner">
+        <div class="story__copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span> Our Story</p>
+          <h2 class="section-title">We don't make perfume. <em>We find the good ones.</em></h2>
+          <p>Bimslee Essentials Hub is a fragrance reseller, not a perfume house. There's no lab and no secret formula — just a carefully chosen shelf of authentic scents we believe are worth your money.</p>
+          <p>We source from trusted suppliers, check every bottle that comes through our hands, and keep the range honest: affordable Riggs sprays, well-loved designer names, and concentrated perfume oils for people who prefer a scent that stays close.</p>
+
+          <ul class="story-list">
+            <li><span>✦</span> 100% authentic, sourced bottles</li>
+            <li><span>✦</span> Sprays, body mists &amp; perfume oils</li>
+            <li><span>✦</span> Nationwide delivery from Lagos</li>
+          </ul>
+          <a href="#ritual" class="text-link">Wear it your way <span>→</span></a>
+        </div>
+
+        <div class="story__visual" data-reveal style="--delay:120ms">
+          <div class="story__image story__image--main">
+            <div class="story__image-inner"><span class="story__image-mark">B</span></div>
+          </div>
+          <div class="story__image story__image--small"></div>
+          <div class="story__stat"><strong>12,000+</strong><span>bottles delivered &amp; counting</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RITUAL ============ -->
+    <section class="section ritual" id="ritual">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span> Wear It Your Way</p>
+          <h2 class="section-title">Spray, roll, <em>layer.</em></h2>
+          <p class="section-desc">Whether you picked a bottle of EDP or a little roll-on of oil, here's how to make it last.</p>
+        </div>
+        <div class="steps">
+          <article class="step" data-reveal>
+            <span class="step__number">01</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 5 6.5 5 9.5A5 5 0 0 1 7 12.5C7 9.5 9 7 12 3Z"/></svg></div>
+            <h3>Spray or roll</h3>
+            <p>EDPs go on pulse points — wrists, neck, behind the ears. For perfume oils, a small roll-on at the same spots is plenty.</p>
+          </article>
+          <article class="step" data-reveal style="--delay:80ms">
+            <span class="step__number">02</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div>
+            <h3>Let it settle</h3>
+            <p>Don't rub your wrists together — it crushes the notes. Let the fragrance dry down naturally on clean, moisturised skin.</p>
+          </article>
+          <article class="step" data-reveal style="--delay:160ms">
+            <span class="step__number">03</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16c3-2 5 2 8 0s5-2 8 0"/><path d="M4 11c3-2 5 2 8 0s5-2 8 0"/><path d="M4 6c3-2 5 2 8 0s5-2 8 0"/></svg></div>
+            <h3>Layer for depth</h3>
+            <p>Roll on a perfume oil first, then spray your EDP over it. The oil holds the scent closer and makes it last longer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="testimonial-slider" id="testimonialSlider" aria-roledescription="carousel" aria-label="Customer reviews">
+          <div class="testimonial-track">
+            <figure class="testimonial is-active" role="group" aria-label="Review 1 of 3">
+              <div class="stars">★★★★★</div>
+              <blockquote>“My Riggs Hero arrived in Abuja in two days and it lasts all day. I've already ordered a second bottle.”</blockquote>
+              <figcaption><strong>Ada O.</strong><span>Verified buyer · Riggs Hero EDP</span></figcaption>
+            </figure>
+            <figure class="testimonial" role="group" aria-label="Review 2 of 3" hidden>
+              <div class="stars">★★★★★</div>
+              <blockquote>“I started with the ₦5,500 Naseem oil and now I'm hooked. It smells expensive and fits in my handbag.”</blockquote>
+              <figcaption><strong>Fatima K.</strong><span>Verified buyer · Naseem Burhan Oil</span></figcaption>
+            </figure>
+            <figure class="testimonial" role="group" aria-label="Review 3 of 3" hidden>
+              <div class="stars">★★★★★</div>
+              <blockquote>“Finally a shop that sells real brands at fair prices. The quick view made it easy to compare the Riggs scents.”</blockquote>
+              <figcaption><strong>Tunde A.</strong><span>Verified buyer · Riggs London</span></figcaption>
+            </figure>
+          </div>
+          <div class="testimonial-controls">
+            <button class="slider-btn" id="testPrev" aria-label="Previous review">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10 6l-6 6 6 6"/></svg>
+            </button>
+            <div class="slider-dots" id="sliderDots" aria-label="Choose review"></div>
+            <button class="slider-btn" id="testNext" aria-label="Next review">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL ============ -->
+    <section class="section journal" id="journal">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span> The Scent Guide</p>
+            <h2 class="section-title">Good to <em>know.</em></h2>
+          </div>
+          <p class="section-desc">Short reads to help you choose well and wear it better.</p>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-card" data-reveal>
+            <div class="journal-card__image journal-card__image--1"><span>01</span></div>
+            <div class="journal-card__body"><span class="journal-card__meta">Brands · 4 min</span><h3>Why Riggs London is Nigeria's everyday favourite</h3><a href="#newsletter" class="text-link">Read more <span>→</span></a></div>
+          </article>
+          <article class="journal-card" data-reveal style="--delay:80ms">
+            <div class="journal-card__image journal-card__image--2"><span>02</span></div>
+            <div class="journal-card__body"><span class="journal-card__meta">Guide · 6 min</span><h3>Perfume oil vs spray: which one is for you?</h3><a href="#newsletter" class="text-link">Read more <span>→</span></a></div>
+          </article>
+          <article class="journal-card" data-reveal style="--delay:160ms">
+            <div class="journal-card__image journal-card__image--3"><span>03</span></div>
+            <div class="journal-card__body"><span class="journal-card__meta">The Ritual · 5 min</span><h3>How to layer an oil under your EDP</h3><a href="#newsletter" class="text-link">Read more <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter" id="newsletter">
+      <div class="container newsletter__inner" data-reveal>
+        <div class="newsletter__copy">
+          <p class="eyebrow"><span class="eyebrow__line"></span> The Scent List</p>
+          <h2>New drops, <em>first</em> in your inbox.</h2>
+          <p>Restock alerts, new brands and 10% off your first order. Nothing else, we promise.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <div class="newsletter__field">
+            <input type="email" id="emailInput" name="email" placeholder="Your email address" aria-label="Email address" required autocomplete="email" />
+            <button type="submit" class="btn btn-dark">Subscribe
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#home"><span class="brand__name">BIMSLEE</span><span class="brand__sub">ESSENTIALS HUB</span></a>
+          <p>Authentic fragrances, curated and resold — never blended in-house. Sprays, designer scents and perfume oils, delivered nationwide.</p>
+          <p class="footer__contact"><a id="footerEmail" href="mailto:hello@bimsleeessentials.com">hello@bimsleeessentials.com</a><br /><a id="footerWhatsapp" href="#">+234 800 000 0000</a></p>
+          <div class="socials">
+            <a href="#home" aria-label="Instagram">ig</a>
+            <a href="#home" aria-label="TikTok">tt</a>
+            <a href="#home" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Shop</h4><a href="#collection">All fragrances</a><a href="#collection">Riggs London</a><a href="#collection">Designer scents</a><a href="#collection">Perfume oils</a></div>
+        <div class="footer__col"><h4>About</h4><a href="#story">Our story</a><a href="#featured">Featured brands</a><a href="#ritual">Wear it your way</a><a href="#journal">Scent guide</a></div>
+        <div class="footer__col"><h4>Help</h4><a href="track.html">Track your order</a><a href="#home">Delivery &amp; returns</a><a href="#home">Authenticity</a><a href="#home">Contact us</a><a href="#newsletter">Scent list</a></div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year"></span> Bimslee Essentials Hub. All rights reserved.</p>
+        <p>Curated with care · Authentic bottles only</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SEARCH OVERLAY ============ -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search fragrances" hidden>
+    <div class="search-overlay__inner">
+      <button class="close-btn" id="searchClose" aria-label="Close search">×</button>
+      <p class="eyebrow">Search the collection</p>
+      <form id="searchForm" class="search-form">
+        <input type="search" id="searchInput" placeholder="Try “Riggs”, “oud”, “oil”…" aria-label="Search fragrances" autocomplete="off" />
+        <button type="submit" class="btn btn-dark">Search</button>
+      </form>
+      <p class="search-hint">Search by brand or note — e.g. Riggs, Yara, oud, vanilla, oil.</p>
+    </div>
+  </div>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping bag" hidden>
+    <div class="cart-drawer__head">
+      <h2>Your bag <span id="drawerCount">(0)</span></h2>
+      <button class="close-btn" id="cartClose" aria-label="Close bag">×</button>
+    </div>
+    <div class="cart-drawer__body" id="cartItems"></div>
+    <div class="cart-drawer__foot" id="cartFoot" hidden>
+      <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₦0</strong></div>
+      <p>Nationwide delivery. Final total confirmed before dispatch.</p>
+      <button class="btn btn-dark btn--block" id="checkoutBtn">Continue to checkout
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ============ QUICK VIEW MODAL ============ -->
+  <div class="modal-backdrop" id="quickBackdrop" hidden></div>
+  <div class="quick-view-modal" id="quickModal" role="dialog" aria-modal="true" aria-labelledby="quickTitle" hidden>
+    <button class="close-btn" id="quickClose" aria-label="Close quick view">×</button>
+    <div class="quick-view-modal__visual" id="quickVisual">
+      <img id="quickImage" class="quick-view-modal__image" src="assets/products/riggs-sceptre.jpg" alt="Product image" />
+    </div>
+    <div class="quick-view-modal__content">
+      <p class="eyebrow" id="quickCategory">Riggs London</p>
+      <h2 id="quickTitle">Riggs Of London Sceptre</h2>
+      <p class="quick-view-modal__notes" id="quickNotes"></p>
+      <p id="quickDescription"></p>
+      <div class="quick-view-modal__meta"><span id="quickSize">100 ML · EAU DE PARFUM</span><strong id="quickPrice">₦54,999</strong></div>
+      <button class="btn btn-dark btn--block" id="quickAdd">Add to bag
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+      </button>
+      <p class="quick-view-modal__ship">100% authentic · Nationwide delivery</p>
+    </div>
+  </div>
+
+  <!-- ============ SCENT FINDER MODAL ============ -->
+  <div class="modal-backdrop" id="finderBackdrop" hidden></div>
+  <div class="finder-modal" id="finderModal" role="dialog" aria-modal="true" aria-labelledby="finderTitle" hidden>
+    <button class="close-btn" id="finderClose" aria-label="Close scent finder">×</button>
+    <div class="finder-modal__inner">
+      <div class="finder-progress" id="finderProgress"><span></span><span></span><span></span></div>
+      <div id="finderStepContent"></div>
+      <div class="finder-modal__footer" id="finderFooter" hidden>
+        <button class="text-link" id="finderBack">← Back</button>
+        <button class="btn btn-dark btn--sm" id="finderNext" disabled>Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TOAST & BACK TO TOP ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
