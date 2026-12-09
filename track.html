@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track your order — Bimslee Essentials Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="track-page">
+  <header class="mini-header">
+    <div class="container mini-header__inner">
+      <a class="brand" href="index.html"><span class="brand__name">BIMSLEE</span><span class="brand__sub">ESSENTIALS HUB</span></a>
+      <a href="index.html">← Back to shop</a>
+    </div>
+  </header>
+
+  <main class="container track-shell">
+    <form class="track-card" id="trackForm" novalidate>
+      <p class="eyebrow"><span class="eyebrow__line"></span> Order tracking</p>
+      <h1>Where's my order?</h1>
+      <p>Enter your order number and the email address you used at checkout.</p>
+
+      <div class="track-form">
+        <label>Order number<input type="text" id="trackId" name="id" placeholder="BM-XXXXXXX" autocomplete="off" required /></label>
+        <label>Email address<input type="email" id="trackEmail" name="email" placeholder="you@example.com" autocomplete="email" required /></label>
+        <button type="submit" class="btn btn-dark">Track order
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="track-error" id="trackError" role="alert" hidden></p>
+    </form>
+
+    <section class="track-card" id="trackResult" hidden style="margin-top:20px">
+      <div class="track-result__head">
+        <div><p class="eyebrow">Order <span id="resultId">BM-000000</span></p><h2 id="resultStatus">Processing</h2></div>
+        <strong id="resultTotal">₦0</strong>
+      </div>
+      <span class="track-status-badge" id="resultBadge">Processing</span>
+      <div class="timeline" id="resultTimeline"></div>
+      <div class="track-items" id="resultItems"></div>
+      <p class="track-note">Status updates automatically while this page is open. Questions? Email us — the address is in the store footer.</p>
+    </section>
+  </main>
+
+  <script src="track.js" defer></script>
+</body>
+</html>
