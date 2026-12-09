@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Checkout — Bimslee Essentials Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="checkout-page">
+  <header class="mini-header">
+    <div class="container mini-header__inner">
+      <a class="brand" href="index.html"><span class="brand__name">BIMSLEE</span><span class="brand__sub">ESSENTIALS HUB</span></a>
+      <a href="index.html#collection">← Back to shop</a>
+    </div>
+  </header>
+
+  <main class="container checkout-shell">
+    <form class="checkout-form" id="checkoutForm" novalidate>
+      <p class="eyebrow"><span class="eyebrow__line"></span> Checkout</p>
+      <h1>Delivery details</h1>
+      <p>We'll use these details to arrange delivery across Nigeria. Please check them carefully.</p>
+
+      <div class="field-grid">
+        <label class="full">Full name<input type="text" id="cName" name="name" placeholder="Your full name" autocomplete="name" required /></label>
+        <label>Email address<input type="email" id="cEmail" name="email" placeholder="you@example.com" autocomplete="email" required /></label>
+        <label>Phone number<input type="tel" id="cPhone" name="phone" placeholder="0800 000 0000" autocomplete="tel" required /></label>
+        <label class="full">Delivery address<input type="text" id="cAddress" name="address" placeholder="Street address, house / flat number" autocomplete="street-address" required /></label>
+        <label>City<input type="text" id="cCity" name="city" placeholder="e.g. Lagos" autocomplete="address-level2" required /></label>
+        <label>State<input type="text" id="cState" name="state" placeholder="e.g. Lagos State" autocomplete="address-level1" required /></label>
+        <label>Postal code (optional)<input type="text" id="cPostal" name="postal" placeholder="e.g. 100001" autocomplete="postal-code" /></label>
+        <label class="full">Delivery note (optional)<textarea id="cNote" name="note" rows="3" placeholder="Landmark, time preferences, anything that helps us find you"></textarea></label>
+      </div>
+
+      <button type="submit" class="btn btn-dark">Continue to payment
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+      </button>
+      <p class="checkout-error" id="checkoutError" role="alert" hidden></p>
+    </form>
+
+    <aside class="order-summary">
+      <h2>Your order</h2>
+      <div id="summaryItems"></div>
+      <div class="summary-row"><span>Subtotal</span><span id="summarySubtotal">₦0</span></div>
+      <div class="summary-row"><span>Delivery</span><span>Confirmed before dispatch</span></div>
+      <div class="summary-total"><span>Total</span><strong id="summaryTotal">₦0</strong></div>
+      <p class="secure-note">You'll review and pay on the next step.</p>
+    </aside>
+  </main>
+
+  <script src="checkout.js" defer></script>
+</body>
+</html>
