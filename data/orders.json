@@ -1,0 +1,31 @@
+[
+  {
+    "id": "BM-MXFF4FFB",
+    "customer": {
+      "name": "Tobenna Okafor",
+      "email": "tobennaokafor7@gmail.com",
+      "phone": "dv",
+      "address": "efe",
+      "city": "wg",
+      "state": "lagos",
+      "postal": "342",
+      "note": "wegwe"
+    },
+    "items": [
+      {
+        "id": 5,
+        "name": "Armaf Club de Nuit Untold",
+        "price": 62500,
+        "qty": 1,
+        "image": "assets/products/club-de-nuit-untold.jpg"
+      }
+    ],
+    "subtotal": 62500,
+    "delivery": 0,
+    "total": 62500,
+    "status": "delivered",
+    "payment": "Paystack Demo",
+    "createdAt": "2026-12-09T00:57:00.695Z",
+    "updatedAt": "2026-12-09T00:58:31.963Z"
+  }
+]
