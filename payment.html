@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Demo Payment — Bimslee Essentials Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="payment-page">
+  <header class="mini-header" style="width:100%;">
+    <div class="container mini-header__inner">
+      <a class="brand" href="index.html"><span class="brand__name">BIMSLEE</span><span class="brand__sub">ESSENTIALS HUB</span></a>
+      <a href="checkout.html">← Back to checkout</a>
+    </div>
+  </header>
+
+  <main class="pay-card">
+    <div class="pay-card__top"><strong>Paystack</strong><span>Demo mode</span></div>
+
+    <div class="pay-card__body" id="payBody">
+      <p class="eyebrow">Secure payment</p>
+      <div class="pay-amount" id="payAmount">₦0</div>
+      <p id="payContext">Complete your demo payment to place your order.</p>
+      <span class="demo-badge">Demo only — no real charge</span>
+
+      <form class="pay-card__form" id="payForm" novalidate>
+        <label>Card number<input type="text" id="cardNumber" inputmode="numeric" placeholder="4242 4242 4242 4242" maxlength="19" /></label>
+        <label>Name on card<input type="text" id="cardName" placeholder="Name on card" autocomplete="cc-name" /></label>
+        <div class="row">
+          <label>Expiry<input type="text" id="cardExpiry" placeholder="MM / YY" maxlength="7" /></label>
+          <label>CVV<input type="text" id="cardCvv" placeholder="123" maxlength="4" /></label>
+        </div>
+        <button type="submit" class="btn btn-dark" id="payButton">Pay now</button>
+      </form>
+      <p class="pay-note">This is a demonstration page. Card details are never sent to the server. Replace this page with the real Paystack integration when ready.</p>
+      <p class="pay-error" id="payError" role="alert" hidden></p>
+    </div>
+
+    <div class="pay-card__body pay-success" id="paySuccess" hidden>
+      <div class="success-icon">✓</div>
+      <h1>Payment successful</h1>
+      <p>Thank you. Your order has been sent to the store and will appear in the admin dashboard.</p>
+      <span class="order-id" id="orderId">BM-000000</span>
+      <p>A confirmation has been recorded for <strong id="orderEmail">your email</strong>.</p>
+      <a class="text-link" id="trackLink" href="track.html" style="margin-bottom:18px">Track your order <span>→</span></a><br />
+      <a class="btn btn-dark" href="index.html">Continue shopping</a>
+    </div>
+  </main>
+
+  <script src="payment.js" defer></script>
+</body>
+</html>
